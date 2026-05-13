@@ -1,0 +1,8 @@
+<div class="section-right">
+          <i class="fa-regular fa-envelope"></i>
+          <p>christopher.hiard@gmail.com</p>
+          <i class="fa-solid fa-location-crosshairs"></i>
+          <p>Bruxelles-Woluwé-saint-lambert</p>
+          <i class="fa-solid fa-phone"></i>
+          <p>+32498402266</p>
+        </div>
